@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(node:*)",
+      "Bash(npm rebuild:*)",
+      "Bash(pkill -f localtunnel)",
+      "Bash(npm list:*)"
+    ]
+  }
+}
